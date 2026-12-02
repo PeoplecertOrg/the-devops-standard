@@ -4,47 +4,53 @@
 
 *Companion worksheet for The DevOps Standard.*
 
-**DRAFT FOR AUTHOR AND BRAND REVIEW — not approved for publication**
-
-Use this worksheet with your team to choose one delivery challenge, agree on an improvement to test, and define how you will review the result.
+Choose one constraint or improvement opportunity. Connect it to the Operating Model, agree on an action and expected outcome, then review what changed.
 
 **Team / value stream:**
 
 **Date:**
 
-## 1. Delivery challenge
+## 1. Constraint or opportunity
 
-Where does work wait, fail, or need rework?
+What would you improve?
 
-*Describe one specific challenge and who it affects.*
-
-> Add your response here.
-
-## 2. Evidence
-
-What shows that this is a problem?
-
-*Record an observation, example, or baseline measure.*
+*Describe the current situation and who it affects.*
 
 > Add your response here.
 
-## 3. Relevant book guidance
+## 2. Observable evidence
 
-Which guidance could help?
+What evidence shows the current situation?
 
-*Note the chapter, concept, or capability to explore.*
-
-> Add your response here.
-
-## 4. Improvement to test
-
-What one change will you try?
-
-*Define the action, scope, and trial period.*
+*Record observations, examples, or baseline measures.*
 
 > Add your response here.
 
-## 5. Owner and review date
+## 3. Operating Model link
+
+Where does this fit in the book?
+
+*Relevant practice, DevOps pillar, or Operating Model element: / Chapter / page reference:*
+
+> Add your response here.
+
+## 4. Why this improvement now?
+
+What makes this a priority?
+
+*Consider constraint effect, risk exposure, value, or an evidence gap.*
+
+> Add your response here.
+
+## 5. Action and expected outcome
+
+What will you try, and what should improve?
+
+*Action and trial period: / Expected outcome:*
+
+> Add your response here.
+
+## 6. Owner and review date
 
 Who will lead it, and when will you review?
 
@@ -52,25 +58,26 @@ Who will lead it, and when will you review?
 
 > Add your response here.
 
-## 6. Success measure
+## 7. Success measure
 
-What would show that the change helped?
+How will you know it helped?
 
-*Define the desired change and data to use. Note any effect on quality, stability, or value to watch.*
+*Compare baseline and desired result. Identify the data to use and any effect on quality, stability, or value to watch.*
 
 > Add your response here.
 
-## Review the result
+## Review and learn
 
-Compare the result with your baseline and decide whether to keep, adjust, or stop the change.
+**What changed? What did we learn? What’s next?** Compare results with the baseline and decide whether to keep, adjust, or stop the change.
+
+## Download The DevOps Standard for free
+
+**[GET THE FREE BOOK →](https://www.peoplecert.org/devops-standard)**
 
 ---
 
-**Author review:** Please confirm alignment with the book, terminology, and suitability for publication. This proposed companion worksheet is not the book’s formal maturity self-assessment and does not produce a maturity score.
+This companion planning worksheet is not the book’s formal maturity self-assessment and does not produce a maturity score.
 
-
-[Download the free book](https://www.peoplecert.org/devops-standard)
-
-*Version 0.2 draft, 1 December 2026*
+*Version 0.4 draft, 2 December 2026*
 
 Copyright © PeopleCert International Limited

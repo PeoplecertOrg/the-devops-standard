@@ -60,13 +60,15 @@ The book has **17 chapters**. Read it end to end, or begin with the challenge cl
 
 ## Put the book into practice
 
-Choose one delivery challenge and turn it into an improvement your team can test.
+Choose one constraint or improvement opportunity and turn it into an action your team can test.
 
-The **DevOps Improvement Planning Worksheet** helps you capture the problem, review the evidence, connect it to relevant book guidance, and agree on an action, owner, and success measure.
+The **DevOps Improvement Planning Worksheet** helps you capture observable evidence, identify the relevant practice, DevOps pillar, or Operating Model element, explain why the improvement matters now, and agree on an action, expected outcome, owner, and success measure. Use the review prompts to capture what changed, what you learned, and what comes next.
+
+> **Draft companion resource — awaiting author and brand review.** The worksheet and preview below are for internal review before publication.
 
 <p>
   <a href="resources/DevOps_Improvement_Planning_Worksheet_Draft.md">
-    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, marked Draft for Author and Brand Review, with six planning fields" width="440">
+    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, marked Draft for Author and Brand Review, with seven planning fields" width="440">
   </a>
 </p>
 
