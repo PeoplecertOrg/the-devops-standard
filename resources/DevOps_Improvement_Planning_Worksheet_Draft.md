@@ -1,8 +1,10 @@
+<p><img src="../images/devops-institute-logo.png" alt="DEVOPS INSTITUTE" width="230"></p>
+
 # DevOps Improvement Planning Worksheet
 
-*Proposed companion resource for The DevOps Standard.*
+*Companion worksheet for The DevOps Standard.*
 
-**DRAFT FOR AUTHOR REVIEW — not approved for publication**
+**DRAFT FOR AUTHOR AND BRAND REVIEW — not approved for publication**
 
 Use this worksheet with your team to choose one delivery challenge, agree on an improvement to test, and define how you will review the result.
 
@@ -65,3 +67,10 @@ Compare the result with your baseline and decide whether to keep, adjust, or sto
 ---
 
 **Author review:** Please confirm alignment with the book, terminology, and suitability for publication. This proposed companion worksheet is not the book’s formal maturity self-assessment and does not produce a maturity score.
+
+
+[Download the free book](https://www.peoplecert.org/devops-standard)
+
+*Version 0.2 draft, 1 December 2026*
+
+Copyright © PeopleCert International Limited

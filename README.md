@@ -64,11 +64,11 @@ Choose one delivery challenge and turn it into an improvement your team can test
 
 The **DevOps Improvement Planning Worksheet** helps you capture the problem, review the evidence, connect it to relevant book guidance, and agree on an action, owner, and success measure.
 
-> **Draft companion resource — awaiting author review.** The worksheet and preview below are for internal review before publication.
+> **Draft companion resource — awaiting author and brand review.** The worksheet and preview below are for internal review before publication.
 
 <p>
   <a href="resources/DevOps_Improvement_Planning_Worksheet_Draft.md">
-    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, marked Draft for Author Review, with six planning fields" width="440">
+    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, marked Draft for Author and Brand Review, with six planning fields" width="440">
   </a>
 </p>
 
