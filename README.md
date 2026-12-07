@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://www.peoplecert.org/devops-standard?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=the_devops_standard&amp;utm_content=readme_cover">
-    <img src="images/the-devops-standard-cover.png" alt="The DevOps Standard official book cover" width="280">
+    <img src="images/the-devops-standard-finalist.png" alt="The DevOps Standard book with a DevOps Dozen 2026 Finalist badge" width="760">
   </a>
 </p>
 
@@ -17,6 +17,18 @@ Written for the people building, running, and improving modern digital services,
 **[Download the full book for free →](https://www.peoplecert.org/devops-standard?utm_source=github&utm_medium=referral&utm_campaign=the_devops_standard&utm_content=readme_top)**
 
 The link takes you to the official PeopleCert book page. Complete the short form there to receive your download link by email.
+
+## Support The DevOps Standard in the DevOps Dozen Awards
+
+**The DevOps Standard is a 2026 finalist for Best Independent DevOps Content or Educational Resource.** If the book has helped you or your team, show your support with a vote.
+
+### [Vote for The DevOps Standard →](https://devopsdozen.com/vote.html)
+
+On the ballot, go to **Category 08 — Best Independent DevOps Content or Educational Resource** and select **“The DevOps Standard: The Vendor-Neutral Model for the AI-Driven World!” (PeopleCert)**. You do not need to vote in every category. Submit one ballot per person.
+
+**Voting closes 31 December 2026 at 11:59 p.m. Eastern Time.**
+
+[View the category and finalists](https://devopsdozen.com/finalists/08-best-independent-devops-content-or-educational-resource.html).
 
 ---
 
@@ -64,16 +76,14 @@ Choose one constraint or improvement opportunity and turn it into an action your
 
 The **DevOps Improvement Planning Worksheet** helps you capture observable evidence, identify the relevant practice, DevOps pillar, or Operating Model element, explain why the improvement matters now, and agree on an action, expected outcome, owner, and success measure. Use the review prompts to capture what changed, what you learned, and what comes next.
 
-> **Draft companion resource — awaiting author and brand review.** The worksheet and preview below are for internal review before publication.
-
 <p>
-  <a href="resources/DevOps_Improvement_Planning_Worksheet_Draft.md">
-    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, marked Draft for Author and Brand Review, with seven planning fields" width="440">
+  <a href="resources/DevOps_Improvement_Planning_Worksheet.md">
+    <img src="images/worksheet-preview.png" alt="Preview of the one-page DevOps Improvement Planning Worksheet, with seven planning fields" width="440">
   </a>
 </p>
 
-- **[Get the editable Word worksheet](resources/DevOps_Improvement_Planning_Worksheet_Draft.docx)** — open the file page and use its download control to save a copy.
-- **[View and copy the worksheet on GitHub](resources/DevOps_Improvement_Planning_Worksheet_Draft.md)** — read it in your browser or copy the Markdown into your own working document.
+- **[Get the editable Word worksheet](resources/DevOps_Improvement_Planning_Worksheet.docx)** — open the file page and use its download control to save a copy.
+- **[View and copy the worksheet on GitHub](resources/DevOps_Improvement_Planning_Worksheet.md)** — read it in your browser or copy the Markdown into your own working document.
 
 Use it alongside *The DevOps Standard*. It is a companion planning resource; use the book's formal maturity self-assessment for a structured assessment. The worksheet does not produce a maturity score.
 
