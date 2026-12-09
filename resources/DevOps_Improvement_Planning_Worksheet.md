@@ -72,7 +72,7 @@ How will you know it helped?
 
 ## Download The DevOps Standard for free
 
-**[GET THE FREE BOOK →](https://www.peoplecert.org/devops-standard)**
+**[GET THE FREE BOOK →](https://www.peoplecert.org/devops-standard?utm_source=Linkedin&utm_medium=socialawareness&utm_campaign=PC_202612_BITQ_DOI_AWAR_LNKD_ORGANIC_WW_ALL_GIT-HUB-DOI)**
 
 ---
 

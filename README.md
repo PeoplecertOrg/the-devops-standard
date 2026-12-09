@@ -3,7 +3,7 @@
 ### A vendor-neutral model for an AI-driven world
 
 <p>
-  <a href="https://www.peoplecert.org/devops-standard?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=the_devops_standard&amp;utm_content=readme_cover">
+  <a href="https://www.peoplecert.org/devops-standard?utm_source=Linkedin&amp;utm_medium=socialawareness&amp;utm_campaign=PC_202612_BITQ_DOI_AWAR_LNKD_ORGANIC_WW_ALL_GIT-HUB-DOI">
     <img src="images/the-devops-standard-finalist.png" alt="The DevOps Standard book with a DevOps Dozen 2026 Finalist badge" width="760">
   </a>
 </p>
@@ -14,21 +14,9 @@
 
 Written for the people building, running, and improving modern digital services, it helps teams connect everyday delivery decisions to organizational outcomes—including when AI becomes part of the work.
 
-**[Download the full book for free →](https://www.peoplecert.org/devops-standard?utm_source=github&utm_medium=referral&utm_campaign=the_devops_standard&utm_content=readme_top)**
+**[Download the full book for free →](https://www.peoplecert.org/devops-standard?utm_source=Linkedin&utm_medium=socialawareness&utm_campaign=PC_202612_BITQ_DOI_AWAR_LNKD_ORGANIC_WW_ALL_GIT-HUB-DOI)**
 
 The link takes you to the official PeopleCert book page. Complete the short form there to receive your download link by email.
-
-## Support The DevOps Standard in the DevOps Dozen Awards
-
-**The DevOps Standard is a 2026 finalist for Best Independent DevOps Content or Educational Resource.** If the book has helped you or your team, show your support with a vote.
-
-### [Vote for The DevOps Standard →](https://devopsdozen.com/vote.html)
-
-On the ballot, go to **Category 08 — Best Independent DevOps Content or Educational Resource** and select **“The DevOps Standard: The Vendor-Neutral Model for the AI-Driven World!” (PeopleCert)**. You do not need to vote in every category. Submit one ballot per person.
-
-**Voting closes 31 December 2026 at 11:59 p.m. Eastern Time.**
-
-[View the category and finalists](https://devopsdozen.com/finalists/08-best-independent-devops-content-or-educational-resource.html).
 
 ---
 
@@ -87,10 +75,24 @@ The **DevOps Improvement Planning Worksheet** helps you capture observable evide
 
 Use it alongside *The DevOps Standard*. It is a companion planning resource; use the book's formal maturity self-assessment for a structured assessment. The worksheet does not produce a maturity score.
 
+## Articles and insights from The DevOps Standard
+
+Explore practical perspectives on the book, its Operating Model, and AI-enabled delivery.
+
+- **[Establishing Standards for AI-Enabled Value Delivery](https://www.peoplecert.org/news-and-announcements/establishing-standards-for-AI-enabled-value-delivery)** — Agree on release evidence, operating responsibilities, and customer outcomes for AI-enabled services. *(4 December 2026)*
+
+- **[Bringing AI Governance into DevOps Delivery](https://www.peoplecert.org/news-and-announcements/bringing-ai-governance-into-devops-delivery)** — Explore how engineering capabilities, validation, and accountability help teams manage AI-assisted work. *(3 December 2026)*
+
+- **[Why the DEVOPS INSTITUTE Official Book Matters Now](https://www.peoplecert.org/news-and-announcements/why-the-devops-institute-official-book-matters-now)** — Understand the need for a shared reference that connects DevOps practices across teams and organizations. *(10 November 2026)*
+
+- **[Why AI demands mature DevOps: The case for The DevOps Standard Official Book](https://www.peoplecert.org/news-and-announcements/AI-demands-mature-DevOps)** — Marc Hornbeek explains why faster code generation requires balanced capabilities across the delivery system. *(20 October 2026)*
+
+- **[Why the Industry Needs a DevOps Standard](https://www.peoplecert.org/news-and-announcements/why-the-industry-needs-a-devops-standard)** — See how common principles and terminology support consistent improvement as DevOps matures. *(21 September 2026)*
+
 ## Get the book and share it
 
-**[Get your free copy of The DevOps Standard →](https://www.peoplecert.org/devops-standard?utm_source=github&utm_medium=referral&utm_campaign=the_devops_standard&utm_content=readme_bottom)**
+**[Get your free copy of The DevOps Standard →](https://www.peoplecert.org/devops-standard?utm_source=Linkedin&utm_medium=socialawareness&utm_campaign=PC_202612_BITQ_DOI_AWAR_LNKD_ORGANIC_WW_ALL_GIT-HUB-DOI)**
 
-Know a colleague working on DevOps improvement, platform engineering, reliability, security, or AI-enabled delivery? Share the [official book page](https://www.peoplecert.org/devops-standard?utm_source=github&utm_medium=referral&utm_campaign=the_devops_standard&utm_content=readme_share) so they can access the book too.
+Know a colleague working on DevOps improvement, platform engineering, reliability, security, or AI-enabled delivery? Share the [official book page](https://www.peoplecert.org/devops-standard?utm_source=Linkedin&utm_medium=socialawareness&utm_campaign=PC_202612_BITQ_DOI_AWAR_LNKD_ORGANIC_WW_ALL_GIT-HUB-DOI) so they can access the book too.
 
 *DEVOPS INSTITUTE® is part of PeopleCert.*
